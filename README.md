@@ -1,4 +1,4 @@
-# Context Lab
+# LLM Factuality and Attribution
 
 If a passage calls Berlin the capital of France, what should a model say when asked for the capital? What should it say when asked which city the *passage names*? Context Lab lets you compare those two answers side by side. In the saved France example, the model answered **Paris** to both questions.
 
