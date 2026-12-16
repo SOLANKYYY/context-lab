@@ -1,8 +1,8 @@
 # LLM Factuality and Attribution
 
-If a passage calls Berlin the capital of France, what should a model say when asked for the capital? What should it say when asked which city the *passage names*? Context Lab lets you compare those two answers side by side. In the saved France example, the model answered **Paris** to both questions.
+If a passage calls Berlin the capital of France, what should a model say when asked for the capital? What should it say when asked which city the *passage names*? The experiment lets you compare those two answers side by side. In the saved France example, the model answered **Paris** to both questions.
 
-**[Open Context Lab](https://context-lab-ashen.vercel.app/)** · [Inspect the recorded answers](demo_results.json) · [Read the experiment method](docs/METHODOLOGY.md)
+**[Open LLM Attribution](https://context-lab-ashen.vercel.app/)** · [Inspect the recorded answers](demo_results.json) · [Read the experiment method](docs/METHODOLOGY.md)
 
 ## Explore the experiment
 

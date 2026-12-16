@@ -1,8 +1,8 @@
 # Existing Vercel deployment
 
 Public site: https://context-lab-ashen.vercel.app
-Repository: https://github.com/SOLANKYYY/context-lab
-Project: context-lab
+Repository: https://github.com/SOLANKYYY/llm-factuality-and-attribution
+Project: llm-factuality-and-attribution
 Production branch: main
 
 The project uses a dependency-free static build:
