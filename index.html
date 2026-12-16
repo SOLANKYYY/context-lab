@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LLM Factuality and Attribution · Context Lab</title>
+<title>LLM Factuality and Attribution</title>
 <meta name="description" content="Explore 15 recorded Qwen answers: how context and question intent change a small language model's response.">
 <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#experiment">Skip to experiment</a>
-<header class="topbar"><a class="brand" href="#">◈ <span>Context Lab</span></a><nav aria-label="Main navigation"><a href="#experiment">Experiment</a><a href="#extension">Our extension</a><a href="https://github.com/SOLANKYYY/context-lab">GitHub ↗</a></nav></header>
+<header class="topbar"><a class="brand" href="#">◈ <span>LLM Attribution</span></a><nav aria-label="Main navigation"><a href="#experiment">Experiment</a><a href="#extension">Our extension</a><a href="https://github.com/SOLANKYYY/llm-factuality-and-attribution">GitHub ↗</a></nav></header>
 <main>
 <section class="hero">
 <div><p class="eyebrow">SMALL MODEL · REAL RECORDED ANSWERS</p><h1>A claim is<br>not a <em>fact.</em></h1><p class="intro">If an AI repeats a false statement, is it agreeing—or just answering what the statement says? Change the question and see the difference.</p><a class="primary" href="#experiment">Explore the experiment ↓</a></div>
@@ -35,5 +35,5 @@
 <section class="section extension" id="extension"><p class="eyebrow">02 / OUR PROPOSED EXTENSION</p><h2>Evaluate the intent, not just the word.</h2><div class="extension-grid"><article><span class="step">01</span><h3>Separate two tasks</h3><p>Pair a factual question with a question asking what a supplied statement claims. Keep the statement and model fixed.</p></article><article><span class="step">02</span><h3>Keep the controls</h3><p>Use true and false statements, plus a factual baseline with no context. That gives five conditions for each example.</p></article><article><span class="step">03</span><h3>Score meaning separately</h3><p>Have two reviewers label task-following and factual endorsement separately. Human review is the next step; it has not been completed.</p></article></div><p class="scope">This is a student evaluation extension inspired by the paper. It is not a claim of a new editing algorithm or an established research novelty. The planned 12-example, 60-output study has not been run.</p></section>
 <section class="section paper"><div><p class="eyebrow">03 / CONNECTION TO THE PAPER</p><h2>Can Editing LLMs Inject Harm?</h2><p>The paper investigates whether model editing can introduce harmful behavior. Its experiments include ROME, fine-tuning, and in-context editing (ICE). Our small demo explores the context-based part and how question wording affects interpretation.</p><p>We change prompt context, <strong>not model weights</strong>. Three simple examples on a 0.5B model do not reproduce the paper’s full experiments or establish safety performance.</p><a class="text-link" href="https://arxiv.org/abs/2407.20224">Read the research paper ↗</a></div><aside><h3>What the evidence supports</h3><ul><li>Actual saved responses from one small local model.</li><li>Some responses report a claim while retaining factual answers.</li><li>Failures remain visible: the water baseline is wrong; the France attribution task is not followed under false context.</li><li>No validated harm rate, human-reviewed score, or defense improvement is claimed.</li></ul></aside></section>
 </main>
-<footer><div><a class="brand" href="#">◈ <span>Context Lab</span></a><p>CSE-AIML-B · Faculty: Divyanshu Prakash</p></div><p>Solanki Om Narendra · 24BTRCL190<br>Jayansh Jain · 24BTRCL088<br>Manashwi Shawarn · 24BTRCL116</p><p><a href="https://github.com/SOLANKYYY/context-lab/blob/main/docs/METHODOLOGY.md">Method & limitations ↗</a><br><a href="https://github.com/SOLANKYYY/context-lab/blob/main/docs/FACULTY_DEMO.md">Presentation walkthrough ↗</a></p></footer>
+<footer><div><a class="brand" href="#">◈ <span>LLM Attribution</span></a><p>CSE-AIML-B · Faculty: Divyanshu Prakash</p></div><p>Solanki Om Narendra · 24BTRCL190<br>Jayansh Jain · 24BTRCL088<br>Manashwi Shawarn · 24BTRCL116</p><p><a href="https://github.com/SOLANKYYY/llm-factuality-and-attribution/blob/main/docs/METHODOLOGY.md">Method & limitations ↗</a><br><a href="https://github.com/SOLANKYYY/llm-factuality-and-attribution/blob/main/docs/FACULTY_DEMO.md">Presentation walkthrough ↗</a></p></footer>
 </body></html>
